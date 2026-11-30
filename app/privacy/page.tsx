@@ -9,7 +9,7 @@ export default function PrivacyPage() {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center">
               <Link href="/" className="flex-shrink-0">
-                <img src="/logo.png" alt="Hermello" className="h-20 w-auto" />
+                <img src="/logo.png" alt="Subsitu" className="h-20 w-auto" />
               </Link>
             </div>
             <div className="hidden md:block">
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
           
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Introduction</h2>
           <p className="text-gray-600 mb-6">
-            Hermello ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our employee engagement and recognition platform and website at hermello.com.
+            Subsitu ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our employee engagement and recognition platform and website at subsitu.com.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Information We Collect</h2>
@@ -153,7 +153,7 @@ export default function PrivacyPage() {
             <li><strong>Opt-out:</strong> Opt out of marketing communications</li>
           </ul>
           <p className="text-gray-600 mb-6">
-            To exercise these rights, please contact us at <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a>.
+            To exercise these rights, please contact us at <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a>.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">8. Cookies and Tracking Technologies</h2>
@@ -183,7 +183,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">13. SMS Communications</h2>
           <p className="text-gray-600 mb-4">
-            Hermello may send SMS (text message) communications to users who have opted in. Our SMS program is limited exclusively to <strong>alert related text messages</strong>, which may include:
+            Subsitu may send SMS (text message) communications to users who have opted in. Our SMS program is limited exclusively to <strong>alert related text messages</strong>, which may include:
           </p>
           <ul className="list-disc pl-6 text-gray-600 mb-6 space-y-2">
             <li>Account access and onboarding confirmations</li>
@@ -195,7 +195,7 @@ export default function PrivacyPage() {
             <strong>We do not send marketing or promotional SMS messages.</strong> No mobile information will be shared with or sold to third parties for marketing or promotional purposes.
           </p>
           <p className="text-gray-600 mb-4">
-            Message and data rates may apply. Message frequency varies based on account activity. To opt out of SMS notifications at any time, reply <strong>STOP</strong> to any message. For help, reply <strong>HELP</strong> or contact us at <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a>.
+            Message and data rates may apply. Message frequency varies based on account activity. To opt out of SMS notifications at any time, reply <strong>STOP</strong> to any message. For help, reply <strong>HELP</strong> or contact us at <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a>.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">14. Contact Us</h2>
@@ -203,9 +203,9 @@ export default function PrivacyPage() {
             If you have any questions about this Privacy Policy or our privacy practices, please contact us:
           </p>
           <div className="bg-gray-50 rounded-lg p-6 mb-8">
-            <p className="text-gray-600 mb-2"><strong>Email:</strong> <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a></p>
-            <p className="text-gray-600 mb-2"><strong>Support:</strong> <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a></p>
-            <p className="text-gray-600"><strong>Website:</strong> <a href="/" className="text-[#272329] hover:text-[#4A234F]">https://hermello.com</a></p>
+            <p className="text-gray-600 mb-2"><strong>Email:</strong> <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a></p>
+            <p className="text-gray-600 mb-2"><strong>Support:</strong> <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a></p>
+            <p className="text-gray-600"><strong>Website:</strong> <a href="/" className="text-[#272329] hover:text-[#4A234F]">https://subsitu.com</a></p>
           </div>
 
         </div>
@@ -216,9 +216,9 @@ export default function PrivacyPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <span className="text-2xl font-extrabold text-white tracking-tight">Hermello</span>
+              <span className="text-2xl font-extrabold text-white tracking-tight">Subsitu</span>
               <p className="text-gray-400 mt-3">
-                Hermello — employee engagement software that drives real culture.
+                Subsitu — employee engagement software that drives real culture.
               </p>
             </div>
             <div>
@@ -259,23 +259,23 @@ export default function PrivacyPage() {
             <div>
               <h4 className="font-semibold mb-4">Contact</h4>
               <p className="text-gray-400">
-                support@tryhermello.com
+                support@subsitu.com
               </p>
               <p className="text-gray-400 mt-1">
-                (855) 610-6247
+                (307) 555-0194
               </p>
               <p className="text-gray-400 mt-2 text-sm">
-                7421 Burnet Rd, Suite 184<br />
-                Austin, TX 78757<br />
+                1309 Coffeen Avenue STE 1200<br />
+                Sheridan, WY 82801<br />
                 United States
               </p>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-gray-400">
-            <p>&copy; 2026 Hermello. All rights reserved.</p>
+            <p>&copy; 2026 Subsitu. All rights reserved.</p>
             <div className="flex items-center gap-4">
               {/* LinkedIn */}
-              <a href="https://www.linkedin.com/company/hermello/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-gray-400 hover:text-white transition-colors">
+              <a href="https://www.linkedin.com/company/subsitu/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-gray-400 hover:text-white transition-colors">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                 </svg>

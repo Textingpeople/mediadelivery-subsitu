@@ -10,7 +10,7 @@ export default function HomePage() {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center">
               <Link href="/" className="flex-shrink-0">
-                <img src="/logo.png" alt="Hermello" className="h-20 w-auto" />
+                <img src="/logo.png" alt="Subsitu" className="h-20 w-auto" />
               </Link>
             </div>
             <div className="hidden md:block">
@@ -51,7 +51,7 @@ export default function HomePage() {
             <span className="block text-[#F26B5E] [-webkit-text-stroke:2px_#272329]">People Actually Thrive</span>
           </h1>
           <p className="mt-6 max-w-2xl mx-auto text-xl text-[#4A234F]">
-            From peer recognition to performance rewards, Hermello gives your team the tools to feel valued every day. Stronger culture, lower turnover, better results.
+            From peer recognition to performance rewards, Subsitu gives your team the tools to feel valued every day. Stronger culture, lower turnover, better results.
           </p>
           <div className="mt-10 flex justify-center gap-4">
             <Link
@@ -292,7 +292,7 @@ export default function HomePage() {
       <section className="bg-[#FFF8F2] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-[#272329]">Why Employees Love Hermello</h2>
+            <h2 className="text-4xl font-bold text-[#272329]">Why Employees Love Subsitu</h2>
             <p className="mt-4 text-xl text-[#4A234F]">Real rewards for real effort</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -322,7 +322,7 @@ export default function HomePage() {
               Your Team Deserves Better Than Annual Reviews
             </h2>
             <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
-              Give your employees the recognition they deserve — in real time, every day. Join companies using Hermello to build cultures that last.
+              Give your employees the recognition they deserve — in real time, every day. Join companies using Subsitu to build cultures that last.
             </p>
             <Link
               href="/signup"
@@ -339,9 +339,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <img src="/logo.png" alt="Hermello" className="h-20 w-auto" />
+              <img src="/logo.png" alt="Subsitu" className="h-20 w-auto" />
               <p className="text-gray-400 mt-3">
-                Hermello — employee engagement software that drives real culture.
+                Subsitu — employee engagement software that drives real culture.
               </p>
             </div>
             <div>
@@ -382,20 +382,20 @@ export default function HomePage() {
             <div>
               <h4 className="font-semibold mb-4">Contact</h4>
               <p className="text-gray-400">
-                support@tryhermello.com
+                support@subsitu.com
               </p>
               <p className="text-gray-400 mt-1">
-                (855) 610-6247
+                (307) 555-0194
               </p>
               <p className="text-gray-400 mt-2 text-sm">
-                7421 Burnet Rd, Suite 184<br />
-                Austin, TX 78757<br />
+                1309 Coffeen Avenue STE 1200<br />
+                Sheridan, WY 82801<br />
                 United States
               </p>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-gray-400">
-            <p>&copy; 2026 Hermello. All rights reserved.</p>
+            <p>&copy; 2026 Subsitu. All rights reserved.</p>
             <div className="flex items-center gap-4">
               {/* Google */}
               <a href="https://share.google/5a06EzpVxSaw9XFQo" target="_blank" rel="noopener noreferrer" aria-label="Google" className="text-gray-400 hover:text-white transition-colors">

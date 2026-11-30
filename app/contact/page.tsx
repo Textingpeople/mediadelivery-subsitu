@@ -40,7 +40,7 @@ export default function ContactPage() {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center">
               <Link href="/" className="flex-shrink-0">
-                <img src="/logo.png" alt="Hermello" className="h-20 w-auto" />
+                <img src="/logo.png" alt="Subsitu" className="h-20 w-auto" />
               </Link>
             </div>
             <div className="hidden md:block">
@@ -95,7 +95,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-lg font-semibold text-[#272329] mb-1">Phone</h3>
                   <a href="tel:+18556106247" className="text-[#4A234F] hover:text-[#272329] text-lg">
-                    (855) 610-6247
+                    (307) 555-0194
                   </a>
                 </div>
               </div>
@@ -106,8 +106,8 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-[#272329] mb-1">Email</h3>
-                  <a href="mailto:support@tryhermello.com" className="text-[#4A234F] hover:text-[#272329] text-lg">
-                    support@tryhermello.com
+                  <a href="mailto:support@subsitu.com" className="text-[#4A234F] hover:text-[#272329] text-lg">
+                    support@subsitu.com
                   </a>
                 </div>
               </div>
@@ -119,8 +119,8 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-lg font-semibold text-[#272329] mb-1">Address</h3>
                   <p className="text-[#4A234F] text-lg leading-relaxed">
-                    7421 Burnet Rd, Suite 184<br />
-                    Austin, TX 78757<br />
+                    1309 Coffeen Avenue STE 1200<br />
+                    Sheridan, WY 82801<br />
                     United States
                   </p>
                 </div>
@@ -273,9 +273,9 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <span className="text-2xl font-extrabold text-white tracking-tight">Hermello</span>
+              <span className="text-2xl font-extrabold text-white tracking-tight">Subsitu</span>
               <p className="text-gray-400 mt-3">
-                Hermello — loyalty tracking software that drives real engagement.
+                Subsitu — loyalty tracking software that drives real engagement.
               </p>
             </div>
             <div>
@@ -316,23 +316,23 @@ export default function ContactPage() {
             <div>
               <h4 className="font-semibold mb-4">Contact</h4>
               <p className="text-gray-400">
-                support@tryhermello.com
+                support@subsitu.com
               </p>
               <p className="text-gray-400 mt-1">
-                (855) 610-6247
+                (307) 555-0194
               </p>
               <p className="text-gray-400 mt-2 text-sm">
-                7421 Burnet Rd, Suite 184<br />
-                Austin, TX 78757<br />
+                1309 Coffeen Avenue STE 1200<br />
+                Sheridan, WY 82801<br />
                 United States
               </p>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-gray-400">
-            <p>&copy; 2026 Hermello. All rights reserved.</p>
+            <p>&copy; 2026 Subsitu. All rights reserved.</p>
             <div className="flex items-center gap-4">
               {/* LinkedIn */}
-              <a href="https://www.linkedin.com/company/hermello/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-gray-400 hover:text-white transition-colors">
+              <a href="https://www.linkedin.com/company/subsitu/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-gray-400 hover:text-white transition-colors">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                 </svg>

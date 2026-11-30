@@ -9,7 +9,7 @@ export default function TermsPage() {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center">
               <Link href="/" className="flex-shrink-0">
-                <img src="/logo.png" alt="Hermello" className="h-20 w-auto" />
+                <img src="/logo.png" alt="Subsitu" className="h-20 w-auto" />
               </Link>
             </div>
             <div className="hidden md:block">
@@ -54,12 +54,12 @@ export default function TermsPage() {
           
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Acceptance of Terms</h2>
           <p className="text-gray-600 mb-6">
-            By accessing or using Hermello&apos;s employee engagement platform ("Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, you may not access or use the Service. These Terms apply to all users of the Service, including businesses, HR administrators, managers, and employees.
+            By accessing or using Subsitu&apos;s employee engagement platform ("Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, you may not access or use the Service. These Terms apply to all users of the Service, including businesses, HR administrators, managers, and employees.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Description of Service</h2>
           <p className="text-gray-600 mb-6">
-            Hermello provides an employee engagement and recognition platform that allows businesses to create, manage, and optimize workplace recognition programs. The Service includes:
+            Subsitu provides an employee engagement and recognition platform that allows businesses to create, manage, and optimize workplace recognition programs. The Service includes:
           </p>
           <ul className="list-disc pl-6 text-gray-600 mb-6 space-y-2">
             <li>Employee recognition and points-based rewards management</li>
@@ -115,7 +115,7 @@ export default function TermsPage() {
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">5.3 Rewards Fulfillment</h3>
           <p className="text-gray-600 mb-6">
-            You are solely responsible for fulfilling any rewards, gift cards, extra PTO, or other benefits promised to your employees through your recognition program. Hermello is not responsible for any rewards or benefits offered through your program.
+            You are solely responsible for fulfilling any rewards, gift cards, extra PTO, or other benefits promised to your employees through your recognition program. Subsitu is not responsible for any rewards or benefits offered through your program.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">6. Fees and Payment</h2>
@@ -139,7 +139,7 @@ export default function TermsPage() {
           
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">7.1 Our Rights</h3>
           <p className="text-gray-600 mb-6">
-            The Service and all content, features, and functionality are owned by Hermello and are protected by copyright, trademark, and other intellectual property laws. You may not copy, modify, distribute, or create derivative works based on the Service without our express written permission.
+            The Service and all content, features, and functionality are owned by Subsitu and are protected by copyright, trademark, and other intellectual property laws. You may not copy, modify, distribute, or create derivative works based on the Service without our express written permission.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">7.2 Your Content</h3>
@@ -183,7 +183,7 @@ export default function TermsPage() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">11. Indemnification</h2>
           <p className="text-gray-600 mb-6">
-            You agree to indemnify, defend, and hold harmless Hermello and its officers, directors, employees, and agents from any claims, liabilities, damages, losses, and expenses (including reasonable attorney fees) arising from:
+            You agree to indemnify, defend, and hold harmless Subsitu and its officers, directors, employees, and agents from any claims, liabilities, damages, losses, and expenses (including reasonable attorney fees) arising from:
           </p>
           <ul className="list-disc pl-6 text-gray-600 mb-6 space-y-2">
             <li>Your use of the Service</li>
@@ -231,7 +231,7 @@ export default function TermsPage() {
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">14.2 Entire Agreement</h3>
           <p className="text-gray-600 mb-6">
-            These Terms, together with our Privacy Policy, constitute the entire agreement between you and Hermello regarding the Service and supersede all prior agreements.
+            These Terms, together with our Privacy Policy, constitute the entire agreement between you and Subsitu regarding the Service and supersede all prior agreements.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">14.3 Severability</h3>
@@ -248,32 +248,32 @@ export default function TermsPage() {
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">16.1 Overview</h3>
           <p className="text-gray-600 mb-6">
-            Hermello is committed to responsible and transparent SMS communications. This section describes how and when we use SMS (text messaging) to communicate with our users.
+            Subsitu is committed to responsible and transparent SMS communications. This section describes how and when we use SMS (text messaging) to communicate with our users.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">16.2 What We Send</h3>
           <p className="text-gray-600 mb-6">
-            Hermello <strong>only sends alert related text messages</strong> via SMS. We do not send marketing, promotional, or advertising messages of any kind. Examples of alerts include recognition notifications, reward activity updates, and account security alerts.
+            Subsitu <strong>only sends alert related text messages</strong> via SMS. We do not send marketing, promotional, or advertising messages of any kind. Examples of alerts include recognition notifications, reward activity updates, and account security alerts.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">16.3 Opt-In</h3>
           <p className="text-gray-600 mb-6">
-            SMS notifications are optional. You may opt in to receive transactional SMS messages during the account registration process by checking the SMS opt-in box. Opting in is not required to use the Hermello platform.
+            SMS notifications are optional. You may opt in to receive transactional SMS messages during the account registration process by checking the SMS opt-in box. Opting in is not required to use the Subsitu platform.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">16.4 Opt-Out</h3>
           <p className="text-gray-600 mb-6">
-            You may opt out of SMS notifications at any time by replying <strong>STOP</strong> to any message you receive from us. After opting out, you will no longer receive SMS messages from Hermello. To re-enable SMS notifications, contact us at <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a>.
+            You may opt out of SMS notifications at any time by replying <strong>STOP</strong> to any message you receive from us. After opting out, you will no longer receive SMS messages from Subsitu. To re-enable SMS notifications, contact us at <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a>.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">16.5 Help</h3>
           <p className="text-gray-600 mb-6">
-            For help with SMS messages, reply <strong>HELP</strong> to any message or contact us at <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a> or <a href="tel:+18556106247" className="text-[#272329] hover:text-[#4A234F]">(855) 610-6247</a>.
+            For help with SMS messages, reply <strong>HELP</strong> to any message or contact us at <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a> or <a href="tel:+18556106247" className="text-[#272329] hover:text-[#4A234F]">(307) 555-0194</a>.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">16.6 Message &amp; Data Rates</h3>
           <p className="text-gray-600 mb-6">
-            Message and data rates may apply depending on your mobile carrier and plan. Message frequency varies based on your account activity. Hermello is not responsible for any charges incurred from your mobile carrier.
+            Message and data rates may apply depending on your mobile carrier and plan. Message frequency varies based on your account activity. Subsitu is not responsible for any charges incurred from your mobile carrier.
           </p>
 
           <h3 className="text-xl font-semibold text-gray-900 mt-6 mb-3">16.7 Data Privacy</h3>
@@ -292,9 +292,9 @@ export default function TermsPage() {
             If you have any questions about these Terms, please contact us:
           </p>
           <div className="bg-gray-50 rounded-lg p-6 mb-8">
-            <p className="text-gray-600 mb-2"><strong>Email:</strong> <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a></p>
-            <p className="text-gray-600 mb-2"><strong>Support:</strong> <a href="mailto:support@tryhermello.com" className="text-[#272329] hover:text-[#4A234F]">support@tryhermello.com</a></p>
-            <p className="text-gray-600"><strong>Website:</strong> <a href="https://hermello.com" className="text-[#272329] hover:text-[#4A234F]">https://hermello.com</a></p>
+            <p className="text-gray-600 mb-2"><strong>Email:</strong> <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a></p>
+            <p className="text-gray-600 mb-2"><strong>Support:</strong> <a href="mailto:support@subsitu.com" className="text-[#272329] hover:text-[#4A234F]">support@subsitu.com</a></p>
+            <p className="text-gray-600"><strong>Website:</strong> <a href="https://subsitu.com" className="text-[#272329] hover:text-[#4A234F]">https://subsitu.com</a></p>
           </div>
 
         </div>
@@ -305,9 +305,9 @@ export default function TermsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8">
             <div>
-              <span className="text-2xl font-extrabold text-white tracking-tight">Hermello</span>
+              <span className="text-2xl font-extrabold text-white tracking-tight">Subsitu</span>
               <p className="text-gray-400 mt-3">
-                Hermello — employee engagement software that drives real culture.
+                Subsitu — employee engagement software that drives real culture.
               </p>
             </div>
             <div>
@@ -348,23 +348,23 @@ export default function TermsPage() {
             <div>
               <h4 className="font-semibold mb-4">Contact</h4>
               <p className="text-gray-400">
-                support@tryhermello.com
+                support@subsitu.com
               </p>
               <p className="text-gray-400 mt-1">
-                (855) 610-6247
+                (307) 555-0194
               </p>
               <p className="text-gray-400 mt-2 text-sm">
-                7421 Burnet Rd, Suite 184<br />
-                Austin, TX 78757<br />
+                1309 Coffeen Avenue STE 1200<br />
+                Sheridan, WY 82801<br />
                 United States
               </p>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-gray-400">
-            <p>&copy; 2026 Hermello. All rights reserved.</p>
+            <p>&copy; 2026 Subsitu. All rights reserved.</p>
             <div className="flex items-center gap-4">
               {/* LinkedIn */}
-              <a href="https://www.linkedin.com/company/hermello/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-gray-400 hover:text-white transition-colors">
+              <a href="https://www.linkedin.com/company/subsitu/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-gray-400 hover:text-white transition-colors">
                 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                 </svg>

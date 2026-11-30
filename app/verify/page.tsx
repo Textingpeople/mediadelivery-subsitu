@@ -114,7 +114,7 @@ function VerifyPageContent() {
         {/* Footer */}
         <div className="text-center pt-6 border-t border-[#F6B26B]">
           <p className="text-xs text-[#4A234F]">
-            Secured by Hermello
+            Secured by Subsitu
           </p>
         </div>
       </div>
