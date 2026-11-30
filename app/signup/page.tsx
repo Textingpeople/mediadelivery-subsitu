@@ -50,7 +50,7 @@ export default function SignupPage() {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center">
               <Link href="/" className="flex-shrink-0">
-                <img src="/logo.png" alt="Subsitu" className="h-20 w-auto" />
+                <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.5rem", color: "#272329", letterSpacing: "-0.02em" }}>Subsitu</span>
               </Link>
             </div>
             <div className="hidden md:block">
