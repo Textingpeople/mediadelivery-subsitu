@@ -13,20 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Hermello — Employee Engagement That Works",
-  description: "Hermello helps businesses connect with and retain their teams through simple, effective engagement tools. Get started today.",
+  title: "Subsitu — Employee Engagement That Works",
+  description: "Subsitu helps businesses connect with and retain their teams through simple, effective engagement tools. Get started today.",
   keywords: "employee engagement, employee recognition, workplace culture, employee rewards, team engagement, HR software, employee retention",
   openGraph: {
-    title: "Hermello — Employee Engagement That Works",
-    description: "Hermello helps businesses connect with and retain their teams through simple, effective engagement tools delivered directly to employees' phones.",
-    url: "https://www.hermello.com",
-    siteName: "Hermello",
+    title: "Subsitu — Employee Engagement That Works",
+    description: "Subsitu helps businesses connect with and retain their teams through simple, effective engagement tools delivered directly to employees' phones.",
+    url: "https://www.subsitu.com",
+    siteName: "Subsitu",
     images: [
       {
         url: "/logo.png",
         width: 1200,
         height: 630,
-        alt: "Hermello — Employee Engagement Platform",
+        alt: "Subsitu — Employee Engagement Platform",
       },
     ],
     locale: "en_US",
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hermello — Employee Engagement That Works",
-    description: "Hermello helps businesses connect with and retain their teams through simple, effective engagement tools.",
+    title: "Subsitu — Employee Engagement That Works",
+    description: "Subsitu helps businesses connect with and retain their teams through simple, effective engagement tools.",
     images: ["/logo.png"],
   },
   robots: {
