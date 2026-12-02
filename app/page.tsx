@@ -1,95 +1,173 @@
 import Link from 'next/link';
-import { Star, TrendingUp, Users, Award, BarChart3, Zap, Heart, CheckCircle } from 'lucide-react';
+import {
+  Award,
+  BarChart3,
+  Bell,
+  CalendarHeart,
+  CheckCircle,
+  Heart,
+  MessageSquareHeart,
+  Star,
+  Trophy,
+  TrendingUp,
+  Users,
+  Zap,
+} from 'lucide-react';
+import Nav from '@/app/components/Nav';
+import Footer from '@/app/components/Footer';
+
+const benefitTiles = [
+  { icon: Zap, title: 'Recognize in seconds' },
+  { icon: CalendarHeart, title: 'Celebrate every milestone' },
+  { icon: BarChart3, title: 'See engagement at a glance' },
+];
+
+const features = [
+  {
+    icon: MessageSquareHeart,
+    title: 'Peer Shoutouts',
+    desc: 'Anyone can thank a teammate in seconds, with a note the whole team can see.',
+  },
+  {
+    icon: CalendarHeart,
+    title: 'Milestones & Celebrations',
+    desc: 'Birthdays, work anniversaries and project wins are celebrated automatically.',
+  },
+  {
+    icon: Award,
+    title: 'Badges',
+    desc: 'Managers and peers award badges for values like teamwork, ownership and customer care. Badges are recognition only — no cash value.',
+  },
+  {
+    icon: Trophy,
+    title: 'Monthly Nominations',
+    desc: 'Run team nominations and spotlight the people who made a difference.',
+  },
+  {
+    icon: BarChart3,
+    title: 'Engagement Insights',
+    desc: 'See participation trends by team so you know where recognition is happening.',
+  },
+  {
+    icon: Bell,
+    title: 'Email & Text Alerts',
+    desc: "Employees can choose to get a heads-up when they're recognized. Text alerts are optional.",
+  },
+];
+
+const steps = [
+  { title: 'Set up your workspace', desc: 'Add your teams and choose your recognition values.' },
+  { title: 'Invite your people', desc: 'Employees join with your Company ID.' },
+  { title: 'Recognize every day', desc: 'Shoutouts, badges and milestones flow into a shared feed.' },
+  { title: 'Watch culture grow', desc: 'Track participation and celebrate wins together.' },
+];
+
+const feedItems = [
+  {
+    icon: MessageSquareHeart,
+    title: 'Shoutout',
+    desc: '\u201CThanks for jumping in on the launch checklist!\u201D \u2014 from your teammate',
+  },
+  { icon: Award, title: 'Badge earned', desc: 'Customer Care' },
+  { icon: CalendarHeart, title: 'Work anniversary', desc: '2 years with the team' },
+  { icon: Trophy, title: 'Nominated', desc: 'Team Spotlight for March' },
+];
+
+const workplaces = [
+  {
+    title: 'Small & Mid-Size Teams',
+    desc: 'Build a strong culture from day one. Recognize wins, celebrate milestones, and keep your team connected as you grow.',
+    bullets: ['Peer shoutouts', 'Milestone celebrations', 'Easy onboarding with a Company ID'],
+    featured: false,
+  },
+  {
+    title: 'Corporate & Enterprise',
+    desc: 'Encourage recognition across departments, locations, and remote teams with one platform that scales.',
+    bullets: ['Multi-department support', 'Manager-led recognition', 'Engagement insights'],
+    featured: true,
+  },
+  {
+    title: 'Remote & Hybrid Teams',
+    desc: 'Keep distributed teams connected. Bridge the gap between remote and in-office employees with digital recognition.',
+    bullets: ['Virtual shoutouts & badges', 'Optional email & SMS alerts', 'A shared recognition feed'],
+    featured: false,
+  },
+];
+
+const employeeLove = [
+  {
+    icon: CheckCircle,
+    title: 'Instant Recognition',
+    desc: 'Get recognized the moment you achieve something great — no waiting for annual reviews.',
+  },
+  {
+    icon: Users,
+    title: 'Team Connection',
+    desc: 'Celebrate wins together. Peer recognition builds stronger bonds and a more supportive culture.',
+  },
+  {
+    icon: TrendingUp,
+    title: 'Career Growth',
+    desc: 'Build a recognition history that shows your impact over time.',
+  },
+  {
+    icon: Heart,
+    title: 'Celebrate Milestones',
+    desc: 'Never miss a birthday or work anniversary again.',
+  },
+];
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-white">
-      {/* Navigation */}
-      <nav className="bg-white shadow-sm border-b border-[#F6B26B]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-20">
-            <div className="flex items-center">
-              <Link href="/" className="flex-shrink-0">
-                <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.5rem", color: "#272329", letterSpacing: "-0.02em" }}>Subsitu</span>
-              </Link>
-            </div>
-            <div className="hidden md:block">
-              <div className="ml-10 flex items-baseline space-x-4">
-                <Link href="/" className="text-[#272329] hover:text-[#272329] px-3 py-2 rounded-md text-sm font-medium">
-                  Home
-                </Link>
-                <Link href="/about" className="text-[#4A234F] hover:text-[#272329] px-3 py-2 rounded-md text-sm font-medium">
-                  About
-                </Link>
-                <Link href="/privacy" className="text-[#4A234F] hover:text-[#272329] px-3 py-2 rounded-md text-sm font-medium">
-                  Privacy
-                </Link>
-                <Link href="/terms" className="text-[#4A234F] hover:text-[#272329] px-3 py-2 rounded-md text-sm font-medium">
-                  Terms
-                </Link>
-                <Link href="/contact" className="text-[#4A234F] hover:text-[#272329] px-3 py-2 rounded-md text-sm font-medium">
-                  Contact
-                </Link>
-                <Link href="/signup" className="bg-[#F26B5E] text-[#272329] hover:bg-[#d4503f] px-4 py-2 rounded-md text-sm font-semibold">
-                  Request Access
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </nav>
+    <div className="min-h-screen bg-[#F8FAFC]">
+      <Nav />
 
       {/* Hero Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <div className="text-center">
-          <div className="inline-flex items-center bg-[#F26B5E] text-[#272329] px-4 py-2 rounded-full text-sm font-semibold mb-8">
-            <Star className="w-4 h-4 mr-2" />
-            Reimagining How Teams Stay Engaged
+          <div className="inline-flex items-center bg-[#DBEAFE] text-[#1E3A8A] px-4 py-2 rounded-full text-sm font-semibold mb-8">
+            <Star className="w-4 h-4 mr-2 text-[#1D4ED8]" />
+            Employee Recognition Platform
           </div>
-          <h1 className="text-5xl font-extrabold text-[#272329] sm:text-6xl md:text-7xl leading-tight">
-            Build a Workplace Where
-            <span className="block text-[#F26B5E] [-webkit-text-stroke:2px_#272329]">People Actually Thrive</span>
+          <h1 className="text-5xl font-extrabold text-[#1E3A8A] sm:text-6xl md:text-7xl leading-tight">
+            Recognition that people
+            <span className="block text-[#1D4ED8]">actually feel.</span>
           </h1>
-          <p className="mt-6 max-w-2xl mx-auto text-xl text-[#4A234F]">
-            From peer recognition to performance rewards, Subsitu gives your team the tools to feel valued every day. Stronger culture, lower turnover, better results.
+          <p className="mt-6 max-w-2xl mx-auto text-xl text-[#1F2937]">
+            Subsitu makes it easy for coworkers and managers to celebrate great work — peer shoutouts, milestone moments and team badges, all in one place your people will actually use.
           </p>
-          <div className="mt-10 flex justify-center gap-4">
+          <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
             <Link
               href="/signup"
-              className="px-8 py-4 bg-[#F26B5E] text-[#272329] text-lg font-semibold rounded-lg hover:bg-[#d4503f] transition-colors shadow-md"
+              className="px-8 py-4 bg-[#1D4ED8] text-white text-lg font-semibold rounded-lg hover:bg-[#1E40AF] transition-colors shadow-md"
             >
-              Request Access
+              Get Started
             </Link>
             <Link
-              href="/about"
-              className="px-8 py-4 bg-white text-[#272329] text-lg font-semibold rounded-lg hover:bg-[#FFF8F2] transition-colors border-2 border-[#4A234F]"
+              href="/contact"
+              className="px-8 py-4 bg-white text-[#1E3A8A] text-lg font-semibold rounded-lg hover:bg-[#DBEAFE] transition-colors border-2 border-[#1E3A8A]"
             >
-              Learn More
+              Talk to Us
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Stats Section */}
-      <section className="bg-[#4A234F] py-16">
+      {/* Benefit Tiles */}
+      <section className="bg-white border-y border-[#E2E8F0] py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <p className="text-4xl font-extrabold text-[#F26B5E]">4x</p>
-              <p className="text-white/70 mt-2">More productive when employees feel recognized</p>
-            </div>
-            <div>
-              <p className="text-4xl font-extrabold text-[#F26B5E]">59%</p>
-              <p className="text-white/70 mt-2">Reduction in turnover with structured recognition</p>
-            </div>
-            <div>
-              <p className="text-4xl font-extrabold text-[#F26B5E]">21%</p>
-              <p className="text-white/70 mt-2">Increase in profitability from engaged workforces</p>
-            </div>
-            <div>
-              <p className="text-4xl font-extrabold text-[#F26B5E]">87%</p>
-              <p className="text-white/70 mt-2">Of employees say recognition motivates them</p>
-            </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {benefitTiles.map((tile) => (
+              <div
+                key={tile.title}
+                className="flex items-center justify-center gap-4 bg-[#DBEAFE] rounded-xl px-6 py-8 border border-[#E2E8F0]"
+              >
+                <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center flex-shrink-0">
+                  <tile.icon className="w-6 h-6 text-[#1D4ED8]" />
+                </div>
+                <p className="text-lg font-semibold text-[#1E3A8A]">{tile.title}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -97,142 +175,74 @@ export default function HomePage() {
       {/* Features Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-[#272329]">One Platform. Every Tool You Need.</h2>
-          <p className="mt-4 text-xl text-[#4A234F]">
-            Built for teams that want to recognize, reward, and retain their best people
+          <h2 className="text-4xl font-bold text-[#1E3A8A]">One Platform. Every Tool You Need.</h2>
+          <p className="mt-4 text-xl text-[#64748B]">
+            Built for teams that want to recognize and celebrate their people every day
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          <div className="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-[#F6B26B]">
-            <div className="flex justify-center mb-4">
-              <div className="w-14 h-14 bg-[#F26B5E] rounded-full flex items-center justify-center">
-                <Award className="w-8 h-8 text-[#272329]" />
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {features.map((feature) => (
+            <div
+              key={feature.title}
+              className="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-[#E2E8F0]"
+            >
+              <div className="flex justify-center mb-4">
+                <div className="w-14 h-14 bg-[#DBEAFE] rounded-full flex items-center justify-center">
+                  <feature.icon className="w-8 h-8 text-[#1D4ED8]" />
+                </div>
               </div>
+              <h3 className="text-xl font-semibold text-[#1E3A8A] text-center mb-3">{feature.title}</h3>
+              <p className="text-[#1F2937] text-center">{feature.desc}</p>
             </div>
-            <h3 className="text-xl font-semibold text-[#272329] text-center mb-3">
-              Points & Recognition
-            </h3>
-            <p className="text-[#4A234F] text-center">
-              Reward employees for hitting milestones, going above and beyond, peer recognition, and any custom achievement that matters to your culture.
-            </p>
-          </div>
-
-          <div className="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-[#F6B26B]">
-            <div className="flex justify-center mb-4">
-              <div className="w-14 h-14 bg-[#F26B5E] rounded-full flex items-center justify-center">
-                <BarChart3 className="w-8 h-8 text-[#272329]" />
-              </div>
-            </div>
-            <h3 className="text-xl font-semibold text-[#272329] text-center mb-3">
-              Engagement Analytics
-            </h3>
-            <p className="text-[#4A234F] text-center">
-              Track participation rates, recognition trends, team morale scores, and at-risk employees with live dashboards and actionable insights.
-            </p>
-          </div>
-
-          <div className="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition-shadow border border-[#F6B26B]">
-            <div className="flex justify-center mb-4">
-              <div className="w-14 h-14 bg-[#F26B5E] rounded-full flex items-center justify-center">
-                <Users className="w-8 h-8 text-[#272329]" />
-              </div>
-            </div>
-            <h3 className="text-xl font-semibold text-[#272329] text-center mb-3">
-              Team Segmentation
-            </h3>
-            <p className="text-[#4A234F] text-center">
-              Organize employees by department, tenure, performance tier, and role to deliver personalized recognition experiences at scale.
-            </p>
-          </div>
+          ))}
         </div>
       </section>
 
       {/* How It Works Section */}
-      <section className="bg-[#FFF8F2] py-24">
+      <section className="bg-[#DBEAFE] py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-[#272329]">How Employee Engagement Works</h2>
-            <p className="mt-4 text-xl text-[#4A234F]">
-              Get your team energized in minutes, not months
-            </p>
+            <h2 className="text-4xl font-bold text-[#1E3A8A]">How Employee Engagement Works</h2>
+            <p className="mt-4 text-xl text-[#1F2937]">Get your team started in minutes, not months</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-16 items-center">
-            <div className="space-y-12">
-              <div className="flex items-start">
-                <div className="flex-shrink-0 w-12 h-12 bg-[#F26B5E] rounded-full flex items-center justify-center font-bold text-[#272329] text-lg mr-6">1</div>
-                <div>
-                  <h3 className="text-2xl font-bold text-[#272329] mb-3">Set Up Your Program</h3>
-                  <p className="text-lg text-[#4A234F] leading-relaxed">
-                    Define your recognition structure, reward tiers, and earning rules. Customize the experience to match your company culture in minutes.
-                  </p>
+            <div className="space-y-10">
+              {steps.map((step, i) => (
+                <div key={step.title} className="flex items-start">
+                  <div className="flex-shrink-0 w-12 h-12 bg-[#1D4ED8] rounded-full flex items-center justify-center font-bold text-white text-lg mr-6">
+                    {i + 1}
+                  </div>
+                  <div>
+                    <h3 className="text-2xl font-bold text-[#1E3A8A] mb-2">{step.title}</h3>
+                    <p className="text-lg text-[#1F2937] leading-relaxed">{step.desc}</p>
+                  </div>
                 </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="flex-shrink-0 w-12 h-12 bg-[#F26B5E] rounded-full flex items-center justify-center font-bold text-[#272329] text-lg mr-6">2</div>
-                <div>
-                  <h3 className="text-2xl font-bold text-[#272329] mb-3">Recognize Your Team</h3>
-                  <p className="text-lg text-[#4A234F] leading-relaxed">
-                    Employees earn points for every achievement — project completions, peer shoutouts, attendance streaks, birthdays, and more.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="flex-shrink-0 w-12 h-12 bg-[#F26B5E] rounded-full flex items-center justify-center font-bold text-[#272329] text-lg mr-6">3</div>
-                <div>
-                  <h3 className="text-2xl font-bold text-[#272329] mb-3">Watch Culture Thrive</h3>
-                  <p className="text-lg text-[#4A234F] leading-relaxed">
-                    Track results in real time. See which programs drive the most engagement and optimize your culture for maximum retention and performance.
-                  </p>
-                </div>
-              </div>
+              ))}
             </div>
 
-            <div className="bg-[#4A234F] rounded-2xl p-10 text-white">
-              <div className="space-y-6">
-                <div className="flex items-center justify-between bg-white/10 rounded-xl p-4">
-                  <div className="flex items-center">
-                    <Award className="w-8 h-8 text-[#F26B5E] mr-3" />
+            {/* Recognition Feed dashboard card */}
+            <div className="bg-white rounded-2xl shadow-xl overflow-hidden border border-[#E2E8F0]">
+              <div className="bg-[#1E3A8A] text-white px-6 py-4 flex items-center justify-between">
+                <p className="font-semibold text-lg">Recognition Feed</p>
+                <span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]" aria-hidden="true"></span>
+              </div>
+              <div className="p-6 space-y-4">
+                {feedItems.map((item) => (
+                  <div
+                    key={item.title}
+                    className="flex items-start gap-4 rounded-xl border border-[#E2E8F0] p-4"
+                  >
+                    <div className="w-11 h-11 bg-[#DBEAFE] rounded-full flex items-center justify-center flex-shrink-0">
+                      <item.icon className="w-6 h-6 text-[#1D4ED8]" />
+                    </div>
                     <div>
-                      <p className="font-semibold">Top Performer Badge</p>
-                      <p className="text-white/60 text-sm">Sarah M. — Q2 Sales Leader</p>
+                      <p className="font-semibold text-[#1E3A8A]">{item.title}</p>
+                      <p className="text-[#1F2937] text-sm mt-0.5">{item.desc}</p>
                     </div>
                   </div>
-                  <span className="text-[#F26B5E] font-bold">+500 pts</span>
-                </div>
-                <div className="flex items-center justify-between bg-white/10 rounded-xl p-4">
-                  <div className="flex items-center">
-                    <Heart className="w-8 h-8 text-[#F26B5E] mr-3" />
-                    <div>
-                      <p className="font-semibold">Peer Recognition</p>
-                      <p className="text-white/60 text-sm">James K. — &quot;Team MVP&quot;</p>
-                    </div>
-                  </div>
-                  <span className="text-[#F26B5E] font-bold">+150 pts</span>
-                </div>
-                <div className="flex items-center justify-between bg-white/10 rounded-xl p-4">
-                  <div className="flex items-center">
-                    <TrendingUp className="w-8 h-8 text-[#F26B5E] mr-3" />
-                    <div>
-                      <p className="font-semibold">Engagement This Month</p>
-                      <p className="text-white/60 text-sm">Across all departments</p>
-                    </div>
-                  </div>
-                  <span className="text-[#F26B5E] font-bold">+41%</span>
-                </div>
-                <div className="flex items-center justify-between bg-white/10 rounded-xl p-4">
-                  <div className="flex items-center">
-                    <Zap className="w-8 h-8 text-[#F26B5E] mr-3" />
-                    <div>
-                      <p className="font-semibold">Milestone Bonus</p>
-                      <p className="text-white/60 text-sm">Maria L. — 2-Year Anniversary</p>
-                    </div>
-                  </div>
-                  <span className="text-[#F26B5E] font-bold">+300 pts</span>
-                </div>
+                ))}
               </div>
             </div>
           </div>
@@ -242,72 +252,52 @@ export default function HomePage() {
       {/* Solutions Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-[#272329]">Built for Every Workplace</h2>
-          <p className="mt-4 text-xl text-[#4A234F]">
-            Whether you&apos;re a startup or an enterprise, engagement scales with you
+          <h2 className="text-4xl font-bold text-[#1E3A8A]">Built for Every Workplace</h2>
+          <p className="mt-4 text-xl text-[#64748B]">
+            Whether you&apos;re a startup or an enterprise, recognition scales with you
           </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
-          <div className="border-2 border-[#F6B26B] rounded-xl p-8 hover:border-[#F26B5E] transition-colors">
-            <h3 className="text-xl font-bold text-[#272329] mb-4">Small & Mid-Size Teams</h3>
-            <p className="text-[#4A234F] mb-6">
-              Build a strong culture from day one. Recognize wins, celebrate milestones, and keep your team motivated as you grow.
-            </p>
-            <ul className="space-y-2 text-[#4A234F]">
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Easy onboarding</li>
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Peer-to-peer recognition</li>
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Birthday & work anniversary rewards</li>
-            </ul>
-          </div>
-
-          <div className="border-2 border-[#F26B5E] rounded-xl p-8 bg-[#FFFDE7]">
-            <div className="inline-block bg-[#F26B5E] text-[#272329] text-xs font-bold px-3 py-1 rounded-full mb-4">MOST POPULAR</div>
-            <h3 className="text-xl font-bold text-[#272329] mb-4">Corporate & Enterprise</h3>
-            <p className="text-[#4A234F] mb-6">
-              Drive engagement across departments, locations, and remote teams with a unified recognition platform that scales.
-            </p>
-            <ul className="space-y-2 text-[#4A234F]">
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Multi-department support</li>
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Manager-led recognition</li>
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Advanced analytics & reporting</li>
-            </ul>
-          </div>
-
-          <div className="border-2 border-[#F6B26B] rounded-xl p-8 hover:border-[#F26B5E] transition-colors">
-            <h3 className="text-xl font-bold text-[#272329] mb-4">Remote & Hybrid Teams</h3>
-            <p className="text-[#4A234F] mb-6">
-              Keep distributed teams connected and motivated. Bridge the gap between remote and in-office employees with digital recognition.
-            </p>
-            <ul className="space-y-2 text-[#4A234F]">
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Virtual shoutouts & badges</li>
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>SMS & email notifications</li>
-              <li className="flex items-center"><span className="w-2 h-2 bg-[#F26B5E] rounded-full mr-3"></span>Team leaderboards</li>
-            </ul>
-          </div>
+          {workplaces.map((w) => (
+            <div
+              key={w.title}
+              className={
+                w.featured
+                  ? 'border-2 border-[#1D4ED8] rounded-xl p-8 bg-[#DBEAFE]'
+                  : 'border-2 border-[#E2E8F0] bg-white rounded-xl p-8 hover:border-[#1D4ED8] transition-colors'
+              }
+            >
+              <h3 className="text-xl font-bold text-[#1E3A8A] mb-4">{w.title}</h3>
+              <p className="text-[#1F2937] mb-6">{w.desc}</p>
+              <ul className="space-y-2 text-[#1F2937]">
+                {w.bullets.map((b) => (
+                  <li key={b} className="flex items-center">
+                    <span className="w-2 h-2 bg-[#F59E0B] rounded-full mr-3 flex-shrink-0"></span>
+                    {b}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 
       {/* Benefits Section */}
-      <section className="bg-[#FFF8F2] py-20">
+      <section className="bg-[#DBEAFE] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-[#272329]">Why Employees Love Subsitu</h2>
-            <p className="mt-4 text-xl text-[#4A234F]">Real rewards for real effort</p>
+            <h2 className="text-4xl font-bold text-[#1E3A8A]">Why Employees Love Subsitu</h2>
+            <p className="mt-4 text-xl text-[#1F2937]">Recognition that feels personal</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              { icon: <CheckCircle className="w-7 h-7 text-[#272329]" />, title: 'Instant Recognition', desc: 'Get recognized the moment you achieve something great — no waiting for annual reviews.' },
-              { icon: <Award className="w-7 h-7 text-[#272329]" />, title: 'Meaningful Rewards', desc: 'Redeem points for gift cards, extra PTO, experiences, and perks that actually matter.' },
-              { icon: <Users className="w-7 h-7 text-[#272329]" />, title: 'Team Connection', desc: 'Celebrate wins together. Peer recognition builds stronger bonds and a more supportive culture.' },
-              { icon: <TrendingUp className="w-7 h-7 text-[#272329]" />, title: 'Career Growth', desc: 'Track your achievements, build your recognition history, and showcase your impact over time.' },
-            ].map((item, i) => (
-              <div key={i} className="text-center">
-                <div className="bg-[#F26B5E] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                  {item.icon}
+            {employeeLove.map((item) => (
+              <div key={item.title} className="text-center">
+                <div className="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <item.icon className="w-7 h-7 text-[#1D4ED8]" />
                 </div>
-                <h3 className="text-lg font-semibold text-[#272329] mb-2">{item.title}</h3>
-                <p className="text-[#4A234F]">{item.desc}</p>
+                <h3 className="text-lg font-semibold text-[#1E3A8A] mb-2">{item.title}</h3>
+                <p className="text-[#1F2937]">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -316,97 +306,36 @@ export default function HomePage() {
 
       {/* CTA Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div className="bg-[#4A234F] rounded-2xl shadow-2xl overflow-hidden">
+        <div
+          className="rounded-2xl shadow-2xl overflow-hidden"
+          style={{ background: 'linear-gradient(135deg, #2563EB 0%, #1E3A8A 100%)' }}
+        >
           <div className="px-6 py-16 sm:px-12 sm:py-20 text-center">
             <h2 className="text-4xl font-bold text-white mb-6">
-              Your Team Deserves Better Than Annual Reviews
+              Ready to build a culture of recognition?
             </h2>
-            <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
-              Give your employees the recognition they deserve — in real time, every day. Join companies using Subsitu to build cultures that last.
+            <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+              Give your people the recognition they deserve — every day, not just at annual reviews.
             </p>
-            <Link
-              href="/signup"
-              className="inline-block px-8 py-4 bg-[#F26B5E] text-[#272329] text-lg font-semibold rounded-lg hover:bg-[#d4503f] transition-colors shadow-lg"
-            >
-              Request Access
-            </Link>
+            <div className="flex flex-col sm:flex-row justify-center gap-4">
+              <Link
+                href="/signup"
+                className="inline-block px-8 py-4 bg-white text-[#1E3A8A] text-lg font-semibold rounded-lg hover:bg-[#DBEAFE] transition-colors shadow-lg"
+              >
+                Get Started
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-block px-8 py-4 border-2 border-white text-white text-lg font-semibold rounded-lg hover:bg-white/10 transition-colors"
+              >
+                Talk to Us
+              </Link>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-[#4A234F] text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-4 gap-8">
-            <div>
-              <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.5rem", color: "#272329", letterSpacing: "-0.02em" }}>Subsitu</span>
-              <p className="text-gray-400 mt-3">
-                Subsitu — employee engagement software that drives real culture.
-              </p>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Product</h4>
-              <ul className="space-y-2">
-                <li>
-                  <Link href="/about" className="text-gray-400 hover:text-white">
-                    About
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/signup" className="text-gray-400 hover:text-white">
-                    Request Access
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Legal</h4>
-              <ul className="space-y-2">
-                <li>
-                  <Link href="/privacy" className="text-gray-400 hover:text-white">
-                    Privacy Policy
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/terms" className="text-gray-400 hover:text-white">
-                    Terms of Service
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/sms-policy" className="text-gray-400 hover:text-white">
-                    SMS Policy
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Contact</h4>
-              <p className="text-gray-400">
-                support@subsitu.com
-              </p>
-              <p className="text-gray-400 mt-1">
-                (307) 555-0194
-              </p>
-              <p className="text-gray-400 mt-2 text-sm">
-                1309 Coffeen Avenue STE 1200<br />
-                Sheridan, WY 82801<br />
-                United States
-              </p>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-gray-400">
-            <p>&copy; 2026 Subsitu. All rights reserved.</p>
-            <div className="flex items-center gap-4">
-              {/* Google */}
-              <a href="https://share.google/5a06EzpVxSaw9XFQo" target="_blank" rel="noopener noreferrer" aria-label="Google" className="text-gray-400 hover:text-white transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

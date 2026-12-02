@@ -13,30 +13,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Subsitu — Employee Engagement That Works",
-  description: "Subsitu helps businesses connect with and retain their teams through simple, effective engagement tools. Get started today.",
-  keywords: "employee engagement, employee recognition, workplace culture, employee rewards, team engagement, HR software, employee retention",
+  title: "Subsitu | Employee Recognition & Engagement",
+  description: "Subsitu helps employers recognize their people every day — peer shoutouts, milestone celebrations, badges and engagement insights in one simple platform.",
+  keywords: "employee recognition, peer shoutouts, employee engagement, workplace culture, work anniversaries, HR software",
   openGraph: {
-    title: "Subsitu — Employee Engagement That Works",
-    description: "Subsitu helps businesses connect with and retain their teams through simple, effective engagement tools delivered directly to employees' phones.",
-    url: "https://www.subsitu.com",
+    title: "Subsitu | Employee Recognition & Engagement",
+    description: "Subsitu helps employers recognize their people every day — peer shoutouts, milestone celebrations, badges and engagement insights in one simple platform.",
+    url: "https://subsitu.com",
     siteName: "Subsitu",
-    images: [
-      {
-        url: "/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Subsitu — Employee Engagement Platform",
-      },
-    ],
     locale: "en_US",
     type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Subsitu — Employee Engagement That Works",
-    description: "Subsitu helps businesses connect with and retain their teams through simple, effective engagement tools.",
-    images: ["/logo.png"],
   },
   robots: {
     index: true,
@@ -51,20 +37,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        {/* Google tag (gtag.js) */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-YLGG52GZ09"></script>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-YLGG52GZ09');
-            `,
-          }}
-        />
-      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
